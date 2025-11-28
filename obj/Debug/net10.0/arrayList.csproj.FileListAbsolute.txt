@@ -1,0 +1,14 @@
+/Users/semihkartal/Desktop/denemler/arrayList/bin/Debug/net10.0/arrayList
+/Users/semihkartal/Desktop/denemler/arrayList/bin/Debug/net10.0/arrayList.deps.json
+/Users/semihkartal/Desktop/denemler/arrayList/bin/Debug/net10.0/arrayList.runtimeconfig.json
+/Users/semihkartal/Desktop/denemler/arrayList/bin/Debug/net10.0/arrayList.dll
+/Users/semihkartal/Desktop/denemler/arrayList/bin/Debug/net10.0/arrayList.pdb
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.AssemblyInfoInputs.cache
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.AssemblyInfo.cs
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.csproj.CoreCompileInputs.cache
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.dll
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/refint/arrayList.dll
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.pdb
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/arrayList.genruntimeconfig.cache
+/Users/semihkartal/Desktop/denemler/arrayList/obj/Debug/net10.0/ref/arrayList.dll
